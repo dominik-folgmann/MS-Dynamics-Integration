@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <title>Webex Sidebar App – Caller Popup</title>
+    <script src="https://unpkg.com/@webex/embeded-app-sdk"></script>
+    <script defer src="app.js"></script>
+    <link rel="stylesheet" href="style.css"/>
+</head>
+
+<body>
+    <h2>📞 Webex – Dynamics Caller Popup</h2>
+
+    <div id="status">Warte auf Anrufereignisse…</div>
+
+    <div id="callInfo" class="hidden">
+        <p><strong>Eingehender Anruf:</strong> <span id="caller"></span></p>
+
+        <button id="openDynamics">Dynamics öffnen</button>
+
+        <label class="toggle">
+            <input type="checkbox" id="autoOpenToggle">
+            <span>Automatisch öffnen</span>
+        </label>
+    </div>
+</body>
+</html>
